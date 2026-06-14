@@ -1,0 +1,35 @@
+# PostgreSQL runtime/data files
+data/
+*.log
+postgresql.log
+postmaster.pid
+
+# Environment variables / secrets
+.env
+*.env
+
+# Python files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# VS Code local settings
+.vscode/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Local SQL test/demo scripts
+sql/edge_case_tests.sql
+sql/detailed_edge_case_tests.sql
+sql/edge_cases_final.sql
